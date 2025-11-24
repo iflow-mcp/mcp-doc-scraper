@@ -3,12 +3,15 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp_doc_scraper"
+name = "iflow-mcp_mcp_doc_scraper"
 version = "0.1.0"
 authors = []
 description = "MCP server for scraping documentation"
 requires-python = ">=3.7"
 dependencies = ["aiohttp", "mcp", "pydantic"]
+
+[project.scripts]
+mcp-doc-scraper = "mcp_doc_scraper:main"
 
 [tool.setuptools]
 packages = ["mcp_doc_scraper"]
